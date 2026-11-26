@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="1138" viewBox="0 0 520 1138" role="img" aria-labelledby="title desc">
 <title id="title">Pankaj Kumar — personal terminal</title>
-<desc id="desc">ASCII portrait derived from Pankaj’s supplied photo. IIT Delhi graduate; AI, product and analytics. GrapeRoot core team: product, strategy, growth and engineering. Projects: AegisRM, Local Speech Lab and Mac Cleanup. Public GitHub stats are dated snapshots.</desc>
+<desc id="desc">ASCII portrait derived from Pankaj’s supplied photo. IIT Delhi graduate; AI, product and analytics. GrapeRoot core team: product, strategy, growth and engineering. Projects: AegisRM and S2S. Public GitHub stats are dated snapshots.</desc>
 <rect x="1" y="1" width="518" height="1136" rx="18" fill="#f6f8fa" stroke="#d0d7de"/>
 <circle cx="25" cy="24" r="5" fill="#f78166"/>
 <circle cx="45" cy="24" r="5" fill="#e3b341"/>
@@ -49,13 +49,11 @@
 <text x="26" y="716" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Product ............... </tspan><tspan fill="#0550ae">Context for coding agents</tspan></text>
 <text x="26" y="739" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Milestone ............. </tspan><tspan fill="#0550ae">10K+ users / 60+ countries</tspan></text>
 <text x="26" y="775" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Builds &amp; tools ────────────────</text>
-<text x="26" y="800" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Building .............. </tspan><tspan fill="#0550ae">AegisRM / Local Speech Lab</tspan></text>
-<text x="26" y="823" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Also .................. </tspan><tspan fill="#0550ae">Mac Cleanup · SwiftUI</tspan></text>
-<text x="26" y="846" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Interests ............. </tspan><tspan fill="#0550ae">Voice AI / Agent context</tspan></text>
-<text x="26" y="882" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Public GitHub snapshot ────────────────</text>
-<text x="26" y="907" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Repositories .......... </tspan><tspan fill="#0550ae">7</tspan></text>
-<text x="26" y="930" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Stars (owned repos) ... </tspan><tspan fill="#0550ae">5</tspan></text>
-<text x="26" y="953" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Followers ............. </tspan><tspan fill="#0550ae">0</tspan></text>
-<text x="26" y="980" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" xml:space="preserve" >2026-11-26 23:15 UTC · refresh manually</text>
-<text x="26" y="1004" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >$ build → measure → iterate</text>
+<text x="26" y="800" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Building .............. </tspan><tspan fill="#0550ae">AegisRM / S2S</tspan></text>
+<text x="26" y="823" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Interests ............. </tspan><tspan fill="#0550ae">Voice AI / Agent context</tspan></text>
+<text x="26" y="859" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Public GitHub snapshot ────────────────</text>
+<text x="26" y="884" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Repositories .......... </tspan><tspan fill="#0550ae">7</tspan></text>
+<text x="26" y="907" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Stars (owned repos) ... </tspan><tspan fill="#0550ae">5</tspan></text>
+<text x="26" y="930" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#953800">Followers ............. </tspan><tspan fill="#0550ae">0</tspan></text>
+<text x="26" y="957" fill="#116329" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >$ build → measure → iterate</text>
 </svg>

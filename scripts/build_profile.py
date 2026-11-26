@@ -53,7 +53,7 @@ def render(theme, mobile, stats, portrait):
         '<title id="title">Pankaj Kumar — personal terminal</title>',
         '<desc id="desc">ASCII portrait derived from Pankaj’s supplied photo. IIT Delhi graduate; '
         'AI, product and analytics. GrapeRoot core team: product, strategy, growth and engineering. '
-        'Projects: AegisRM, Local Speech Lab and Mac Cleanup. Public GitHub stats are dated snapshots.</desc>',
+        'Projects: AegisRM and S2S. Public GitHub stats are dated snapshots.</desc>',
         f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="18" fill="{c["bg"]}" stroke="{c["border"]}"/>']
     def text(x, y, value, color='text', size=16, extra=''):
         parts.append(f'<text x="{x}" y="{y}" fill="{c[color]}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" '
@@ -71,7 +71,6 @@ def render(theme, mobile, stats, portrait):
         text(px,py+i*step,line,'portrait',size)
     if not mobile:
         text(30,663,'PANKAJ KUMAR / IIT DELHI', 'muted', 12)
-        text(30,684,'portrait → ASCII · photo supplied by me','muted',11)
     def row(key, value):
         nonlocal y
         # Fixed-width dotted leaders echo terminal system-information tools.
@@ -99,16 +98,13 @@ def render(theme, mobile, stats, portrait):
     row('Product','Context for coding agents')
     row('Milestone','10K+ users / 60+ countries')
     section('Builds & tools')
-    row('Building','AegisRM / Local Speech Lab')
-    row('Also','Mac Cleanup · SwiftUI')
+    row('Building','AegisRM / S2S')
     row('Interests','Voice AI / Agent context')
     section('Public GitHub snapshot')
     row('Repositories',stats['public_repos'])
     row('Stars (owned repos)',stats['stars_owned_public_repos'])
     row('Followers',stats['followers'])
     y+=4
-    text(x,y,stats['as_of_utc']+' · refresh manually','muted',11 if mobile else 12)
-    y+=24
     text(x,y,'$ build → measure → iterate','green',font)
     parts.append('</svg>')
     return '\n'.join(parts)+'\n'
