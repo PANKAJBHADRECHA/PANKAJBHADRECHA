@@ -101,7 +101,6 @@ def render(theme, mobile, stats, portrait):
     section('Builds & tools')
     row('Building','AegisRM / Local Speech Lab')
     row('Also','Mac Cleanup · SwiftUI')
-    row('Languages','Python / SQL / JS / Swift')
     row('Interests','Voice AI / Agent context')
     section('Public GitHub snapshot')
     row('Repositories',stats['public_repos'])

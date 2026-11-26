@@ -53,12 +53,11 @@
 <text x="488" y="411" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Builds &amp; tools ───────────────</text>
 <text x="488" y="437" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Building .............. </tspan><tspan fill="#a5d6ff">AegisRM / Local Speech Lab</tspan></text>
 <text x="488" y="462" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Also .................. </tspan><tspan fill="#a5d6ff">Mac Cleanup · SwiftUI</tspan></text>
-<text x="488" y="487" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Languages ............. </tspan><tspan fill="#a5d6ff">Python / SQL / JS / Swift</tspan></text>
-<text x="488" y="512" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Interests ............. </tspan><tspan fill="#a5d6ff">Voice AI / Agent context</tspan></text>
-<text x="488" y="550" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Public GitHub snapshot ───────</text>
-<text x="488" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Repositories .......... </tspan><tspan fill="#a5d6ff">7</tspan></text>
-<text x="488" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Stars (owned repos) ... </tspan><tspan fill="#a5d6ff">5</tspan></text>
-<text x="488" y="626" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Followers ............. </tspan><tspan fill="#a5d6ff">0</tspan></text>
-<text x="488" y="655" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" xml:space="preserve" >2026-11-26 23:15 UTC · refresh manually</text>
-<text x="488" y="679" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >$ build → measure → iterate</text>
+<text x="488" y="487" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Interests ............. </tspan><tspan fill="#a5d6ff">Voice AI / Agent context</tspan></text>
+<text x="488" y="525" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >— Public GitHub snapshot ───────</text>
+<text x="488" y="551" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Repositories .......... </tspan><tspan fill="#a5d6ff">7</tspan></text>
+<text x="488" y="576" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Stars (owned repos) ... </tspan><tspan fill="#a5d6ff">5</tspan></text>
+<text x="488" y="601" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan fill="#ffa657">Followers ............. </tspan><tspan fill="#a5d6ff">0</tspan></text>
+<text x="488" y="630" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" xml:space="preserve" >2026-11-26 23:15 UTC · refresh manually</text>
+<text x="488" y="654" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve" >$ build → measure → iterate</text>
 </svg>
