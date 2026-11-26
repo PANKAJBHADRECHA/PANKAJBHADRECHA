@@ -70,7 +70,7 @@ def render(theme, mobile, stats, portrait):
     for i,line in enumerate(portrait):
         text(px,py+i*step,line,'portrait',size)
     if not mobile:
-        text(30,663,'PANKAJ KUMAR / IIT DELHI', 'muted', 12)
+        text(30,663,'PANKAJ KUMAR', 'muted', 12)
     def row(key, value):
         nonlocal y
         # Fixed-width dotted leaders echo terminal system-information tools.
